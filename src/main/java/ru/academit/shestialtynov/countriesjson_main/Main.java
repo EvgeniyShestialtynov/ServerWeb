@@ -1,7 +1,7 @@
-package ru.academit.shestialtynov.countriesjson.countriesjson_main;
+package ru.academit.shestialtynov.countriesjson_main;
 
-import ru.academit.shestialtynov.countriesjson.countriesjson.Country;
-import ru.academit.shestialtynov.countriesjson.countriesjson.Currency;
+import ru.academit.shestialtynov.countriesjson.Country;
+import ru.academit.shestialtynov.countriesjson.Currency;
 import tools.jackson.core.type.TypeReference;
 import tools.jackson.databind.ObjectMapper;
 

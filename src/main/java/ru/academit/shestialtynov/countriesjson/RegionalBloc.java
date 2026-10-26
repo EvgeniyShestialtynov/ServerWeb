@@ -1,4 +1,4 @@
-package ru.academit.shestialtynov.countriesjson.countriesjson;
+package ru.academit.shestialtynov.countriesjson;
 
 import java.util.List;
 
